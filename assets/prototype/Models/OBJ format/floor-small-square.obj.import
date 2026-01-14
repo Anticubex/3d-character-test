@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://jk07025447an"
+path="res://.godot/imported/floor-small-square.obj-e2c97dd5dff19e4a6a40a183b844e4af.mesh"
+
+[deps]
+
+files=["res://.godot/imported/floor-small-square.obj-e2c97dd5dff19e4a6a40a183b844e4af.mesh"]
+
+source_file="res://assets/prototype/Models/OBJ format/floor-small-square.obj"
+dest_files=["res://.godot/imported/floor-small-square.obj-e2c97dd5dff19e4a6a40a183b844e4af.mesh", "res://.godot/imported/floor-small-square.obj-e2c97dd5dff19e4a6a40a183b844e4af.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

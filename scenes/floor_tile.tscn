@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bteusvo7u7bsu"]
+
+[ext_resource type="PackedScene" uid="uid://crfag4nqgfvr5" path="res://assets/prototype/Models/GLB format/floor-small-square.glb" id="1_m07oa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3yc2b"]
+size = Vector3(1, 0.50390625, 1)
+
+[node name="floor-tile" type="StaticBody3D"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="floor-small-square" parent="." instance=ExtResource("1_m07oa")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.24804688, 0)
+shape = SubResource("BoxShape3D_3yc2b")

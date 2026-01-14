@@ -1,0 +1,35 @@
+[gd_scene load_steps=7 format=3 uid="uid://bnpqjonsydvgq"]
+
+[ext_resource type="Script" uid="uid://c0te71neu4rt1" path="res://scenes/player.gd" id="1_3vyb7"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_u8vuu"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3vyb7"]
+
+[sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_u8vuu"]
+
+[sub_resource type="Sky" id="Sky_u8vuu"]
+sky_material = SubResource("PhysicalSkyMaterial_u8vuu")
+
+[sub_resource type="Environment" id="Environment_3vyb7"]
+background_mode = 2
+background_energy_multiplier = 5.0
+sky = SubResource("Sky_u8vuu")
+ambient_light_source = 3
+ambient_light_color = Color(0.5016234, 0.76014006, 0.92679596, 1)
+ambient_light_energy = 6.33
+reflected_light_source = 2
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_3vyb7")
+sensitivity = 0.004
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("CapsuleMesh_u8vuu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_3vyb7")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39818966, 0)
+environment = SubResource("Environment_3vyb7")

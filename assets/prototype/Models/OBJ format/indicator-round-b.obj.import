@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dqg1xf5evayhh"
+path="res://.godot/imported/indicator-round-b.obj-47681073f3803ee3d9414bbf82f55bca.mesh"
+
+[deps]
+
+files=["res://.godot/imported/indicator-round-b.obj-47681073f3803ee3d9414bbf82f55bca.mesh"]
+
+source_file="res://assets/prototype/Models/OBJ format/indicator-round-b.obj"
+dest_files=["res://.godot/imported/indicator-round-b.obj-47681073f3803ee3d9414bbf82f55bca.mesh", "res://.godot/imported/indicator-round-b.obj-47681073f3803ee3d9414bbf82f55bca.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

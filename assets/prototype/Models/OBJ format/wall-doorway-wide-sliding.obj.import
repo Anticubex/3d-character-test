@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dvsn4q5u8ns4g"
+path="res://.godot/imported/wall-doorway-wide-sliding.obj-0c47a9fbaa9a07046b6bc75ad094cb4c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-doorway-wide-sliding.obj-0c47a9fbaa9a07046b6bc75ad094cb4c.mesh"]
+
+source_file="res://assets/prototype/Models/OBJ format/wall-doorway-wide-sliding.obj"
+dest_files=["res://.godot/imported/wall-doorway-wide-sliding.obj-0c47a9fbaa9a07046b6bc75ad094cb4c.mesh", "res://.godot/imported/wall-doorway-wide-sliding.obj-0c47a9fbaa9a07046b6bc75ad094cb4c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

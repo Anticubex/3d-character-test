@@ -1,0 +1,763 @@
+[gd_scene load_steps=3 format=3 uid="uid://fydt7t5hi0bx"]
+
+[ext_resource type="PackedScene" uid="uid://nkqftws13u5e" path="res://assets/prototype/Models/GLB format/floor-square.glb" id="1_rbah5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pcbq7"]
+size = Vector3(12.994507, 0.5107422, 12.991333)
+
+[node name="BigFloor" type="StaticBody3D"]
+
+[node name="Meshes" type="Node3D" parent="."]
+
+[node name="floor-square" parent="Meshes" instance=ExtResource("1_rbah5")]
+
+[node name="floor-square2" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0)
+
+[node name="floor-square3" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+
+[node name="floor-square4" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1)
+
+[node name="floor-square5" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
+
+[node name="floor-square6" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 0)
+
+[node name="floor-square7" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 1)
+
+[node name="floor-square8" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 1)
+
+[node name="floor-square9" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+
+[node name="floor-square10" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -2)
+
+[node name="floor-square11" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+
+[node name="floor-square12" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+
+[node name="floor-square13" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -2)
+
+[node name="floor-square14" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -2)
+
+[node name="floor-square15" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -1)
+
+[node name="floor-square16" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -1)
+
+[node name="floor-square17" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="floor-square18" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 2)
+
+[node name="floor-square19" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+
+[node name="floor-square20" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 3)
+
+[node name="floor-square21" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 2)
+
+[node name="floor-square22" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 2)
+
+[node name="floor-square23" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 3)
+
+[node name="floor-square24" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 3)
+
+[node name="floor-square25" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+
+[node name="floor-square26" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 1)
+
+[node name="floor-square27" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+
+[node name="floor-square28" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -1)
+
+[node name="floor-square29" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="floor-square30" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 3)
+
+[node name="floor-square31" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
+
+[node name="floor-square32" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -3)
+
+[node name="floor-square33" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -3)
+
+[node name="floor-square34" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -3)
+
+[node name="floor-square35" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -3)
+
+[node name="floor-square36" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
+
+[node name="floor-square37" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 1)
+
+[node name="floor-square38" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -2)
+
+[node name="floor-square39" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1)
+
+[node name="floor-square40" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 2)
+
+[node name="floor-square41" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 3)
+
+[node name="floor-square42" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -3)
+
+[node name="floor-square43" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 0)
+
+[node name="floor-square44" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 1)
+
+[node name="floor-square45" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -2)
+
+[node name="floor-square46" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -1)
+
+[node name="floor-square47" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 2)
+
+[node name="floor-square48" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 3)
+
+[node name="floor-square49" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -3)
+
+[node name="floor-square50" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -2)
+
+[node name="floor-square51" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+
+[node name="floor-square52" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -2)
+
+[node name="floor-square53" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -1)
+
+[node name="floor-square54" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -3)
+
+[node name="floor-square55" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -3)
+
+[node name="floor-square56" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -2)
+
+[node name="floor-square57" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1)
+
+[node name="floor-square58" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -3)
+
+[node name="floor-square59" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 0)
+
+[node name="floor-square60" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 1)
+
+[node name="floor-square61" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+
+[node name="floor-square62" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -1)
+
+[node name="floor-square63" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 2)
+
+[node name="floor-square64" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 3)
+
+[node name="floor-square65" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+
+[node name="floor-square66" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 1)
+
+[node name="floor-square67" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -2)
+
+[node name="floor-square68" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -1)
+
+[node name="floor-square69" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 2)
+
+[node name="floor-square70" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 3)
+
+[node name="floor-square71" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -3)
+
+[node name="floor-square72" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -3)
+
+[node name="floor-square73" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="floor-square74" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 1)
+
+[node name="floor-square75" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -2)
+
+[node name="floor-square76" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -1)
+
+[node name="floor-square77" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
+
+[node name="floor-square78" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 3)
+
+[node name="floor-square79" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -3)
+
+[node name="floor-square80" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -2)
+
+[node name="floor-square81" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -1)
+
+[node name="floor-square82" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -2)
+
+[node name="floor-square83" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -1)
+
+[node name="floor-square84" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -3)
+
+[node name="floor-square85" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -3)
+
+[node name="floor-square86" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -2)
+
+[node name="floor-square87" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -1)
+
+[node name="floor-square88" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -3)
+
+[node name="floor-square89" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
+
+[node name="floor-square90" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 1)
+
+[node name="floor-square91" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -2)
+
+[node name="floor-square92" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -1)
+
+[node name="floor-square93" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 2)
+
+[node name="floor-square94" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 3)
+
+[node name="floor-square95" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
+
+[node name="floor-square96" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 1)
+
+[node name="floor-square97" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -2)
+
+[node name="floor-square98" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -1)
+
+[node name="floor-square99" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 2)
+
+[node name="floor-square100" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 3)
+
+[node name="floor-square101" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -3)
+
+[node name="floor-square102" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -3)
+
+[node name="floor-square103" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 0)
+
+[node name="floor-square104" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 1)
+
+[node name="floor-square105" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -2)
+
+[node name="floor-square106" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -1)
+
+[node name="floor-square107" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 2)
+
+[node name="floor-square108" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 3)
+
+[node name="floor-square109" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -3)
+
+[node name="floor-square110" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -2)
+
+[node name="floor-square111" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -1)
+
+[node name="floor-square112" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -2)
+
+[node name="floor-square113" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -1)
+
+[node name="floor-square114" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -3)
+
+[node name="floor-square115" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -3)
+
+[node name="floor-square116" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -2)
+
+[node name="floor-square117" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -1)
+
+[node name="floor-square118" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -3)
+
+[node name="floor-square119" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5)
+
+[node name="floor-square120" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -5)
+
+[node name="floor-square121" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="floor-square122" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -4)
+
+[node name="floor-square123" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -5)
+
+[node name="floor-square124" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -5)
+
+[node name="floor-square125" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -4)
+
+[node name="floor-square126" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -4)
+
+[node name="floor-square127" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -5)
+
+[node name="floor-square128" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+
+[node name="floor-square129" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+
+[node name="floor-square130" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -6)
+
+[node name="floor-square131" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, -6)
+
+[node name="floor-square132" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, -6)
+
+[node name="floor-square133" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -6)
+
+[node name="floor-square134" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -5)
+
+[node name="floor-square135" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -4)
+
+[node name="floor-square136" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -6)
+
+[node name="floor-square137" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -5)
+
+[node name="floor-square138" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -4)
+
+[node name="floor-square139" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -6)
+
+[node name="floor-square140" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -5)
+
+[node name="floor-square141" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -4)
+
+[node name="floor-square142" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -5)
+
+[node name="floor-square143" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+
+[node name="floor-square144" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -6)
+
+[node name="floor-square145" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -6)
+
+[node name="floor-square146" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -5)
+
+[node name="floor-square147" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -4)
+
+[node name="floor-square148" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -6)
+
+[node name="floor-square149" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -5)
+
+[node name="floor-square150" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+
+[node name="floor-square151" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -5)
+
+[node name="floor-square152" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -4)
+
+[node name="floor-square153" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -6)
+
+[node name="floor-square154" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -6)
+
+[node name="floor-square155" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -5)
+
+[node name="floor-square156" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -4)
+
+[node name="floor-square157" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -6)
+
+[node name="floor-square158" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -5)
+
+[node name="floor-square159" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -4)
+
+[node name="floor-square160" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -5)
+
+[node name="floor-square161" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -4)
+
+[node name="floor-square162" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -6)
+
+[node name="floor-square163" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, -6)
+
+[node name="floor-square164" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -5)
+
+[node name="floor-square165" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -4)
+
+[node name="floor-square166" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -6)
+
+[node name="floor-square167" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -5)
+
+[node name="floor-square168" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -4)
+
+[node name="floor-square169" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -5)
+
+[node name="floor-square170" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -4)
+
+[node name="floor-square171" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -6)
+
+[node name="floor-square172" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -6)
+
+[node name="floor-square173" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -5)
+
+[node name="floor-square174" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -4)
+
+[node name="floor-square175" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -6)
+
+[node name="floor-square176" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -5)
+
+[node name="floor-square177" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -4)
+
+[node name="floor-square178" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -5)
+
+[node name="floor-square179" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -4)
+
+[node name="floor-square180" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -6)
+
+[node name="floor-square181" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, -6)
+
+[node name="floor-square182" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -5)
+
+[node name="floor-square183" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -4)
+
+[node name="floor-square184" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -6)
+
+[node name="floor-square185" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+
+[node name="floor-square186" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 5)
+
+[node name="floor-square187" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
+
+[node name="floor-square188" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 6)
+
+[node name="floor-square189" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 5)
+
+[node name="floor-square190" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 5)
+
+[node name="floor-square191" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 6)
+
+[node name="floor-square192" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 6)
+
+[node name="floor-square193" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 5)
+
+[node name="floor-square194" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
+
+[node name="floor-square195" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="floor-square196" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 4)
+
+[node name="floor-square197" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 4)
+
+[node name="floor-square198" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 4)
+
+[node name="floor-square199" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 4)
+
+[node name="floor-square200" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
+
+[node name="floor-square201" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 6)
+
+[node name="floor-square202" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 4)
+
+[node name="floor-square203" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 5)
+
+[node name="floor-square204" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 6)
+
+[node name="floor-square205" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 4)
+
+[node name="floor-square206" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 5)
+
+[node name="floor-square207" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 6)
+
+[node name="floor-square208" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 5)
+
+[node name="floor-square209" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
+
+[node name="floor-square210" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 4)
+
+[node name="floor-square211" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 4)
+
+[node name="floor-square212" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 5)
+
+[node name="floor-square213" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 6)
+
+[node name="floor-square214" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 4)
+
+[node name="floor-square215" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 5)
+
+[node name="floor-square216" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 6)
+
+[node name="floor-square217" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 5)
+
+[node name="floor-square218" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 6)
+
+[node name="floor-square219" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+
+[node name="floor-square220" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 4)
+
+[node name="floor-square221" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 5)
+
+[node name="floor-square222" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="floor-square223" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 4)
+
+[node name="floor-square224" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 5)
+
+[node name="floor-square225" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 6)
+
+[node name="floor-square226" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 5)
+
+[node name="floor-square227" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 6)
+
+[node name="floor-square228" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+
+[node name="floor-square229" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 4)
+
+[node name="floor-square230" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 5)
+
+[node name="floor-square231" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="floor-square232" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 4)
+
+[node name="floor-square233" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 5)
+
+[node name="floor-square234" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 6)
+
+[node name="floor-square235" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 5)
+
+[node name="floor-square236" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 6)
+
+[node name="floor-square237" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 4)
+
+[node name="floor-square238" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 4)
+
+[node name="floor-square239" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 5)
+
+[node name="floor-square240" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 6)
+
+[node name="floor-square241" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 4)
+
+[node name="floor-square242" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 5)
+
+[node name="floor-square243" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 6)
+
+[node name="floor-square244" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 5)
+
+[node name="floor-square245" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 6)
+
+[node name="floor-square246" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 4)
+
+[node name="floor-square247" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 4)
+
+[node name="floor-square248" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 5)
+
+[node name="floor-square249" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 6)
+
+[node name="floor-square250" parent="Meshes" instance=ExtResource("1_rbah5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 4)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005554199, -0.2446289, 0.014221191)
+shape = SubResource("BoxShape3D_pcbq7")

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://2ppsn0y1umnl"
+path="res://.godot/imported/pipe-half-section.obj-1a616cdf47d31f54e6b673514e726bed.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pipe-half-section.obj-1a616cdf47d31f54e6b673514e726bed.mesh"]
+
+source_file="res://assets/prototype/Models/OBJ format/pipe-half-section.obj"
+dest_files=["res://.godot/imported/pipe-half-section.obj-1a616cdf47d31f54e6b673514e726bed.mesh", "res://.godot/imported/pipe-half-section.obj-1a616cdf47d31f54e6b673514e726bed.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=3 uid="uid://vgclpeci081k"]
+
+[ext_resource type="PackedScene" uid="uid://bnpqjonsydvgq" path="res://scenes/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://fydt7t5hi0bx" path="res://scenes/big_floor.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://dekdy0vip2kb5" path="res://scenes/cube.tscn" id="3_sugp2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0wfyh"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_sugp2"]
+sky_material = SubResource("ProceduralSkyMaterial_0wfyh")
+
+[sub_resource type="Environment" id="Environment_jyhfs"]
+background_mode = 2
+sky = SubResource("Sky_sugp2")
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="Node3D" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_jyhfs")
+
+[node name="Player" parent="." instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2762704, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.95800287, 0.11317783, -0.26347923, 0, 0.9188188, 0.39467973, 0.28675866, -0.3781043, 0.880231, -6.549839, 5.507085, -10.284176)
+
+[node name="BigFloor" parent="." instance=ExtResource("2_0wfyh")]
+
+[node name="Cube" parent="." instance=ExtResource("3_sugp2")]
+transform = Transform3D(4.49, 0, 0, 0, 4.49, 0, 0, 0, 4.49, 8.629567, 0, -3.4129486)
+
+[node name="Cube2" parent="." instance=ExtResource("3_sugp2")]
+transform = Transform3D(4.49, 0, 0, 0, 4.49, 0, 0, 0, 4.49, 8.629567, 4.354785, 3.6335425)
